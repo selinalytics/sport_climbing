@@ -1,0 +1,18 @@
+[project]
+name = "speedcv"
+version = "0.5.1"
+description = "IFSC speed climbing video intelligence system"
+readme = "README.md"
+license = {text = "CC-BY-NC-4.0"}
+authors = [{name = "Selina Merfol"}]
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "pydantic>=2", "pyarrow", "typer"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+include = ["speedcv*"]
+
+[tool.setuptools.package-data]
+"speedcv.wall_calibration" = ["data/*.json"]

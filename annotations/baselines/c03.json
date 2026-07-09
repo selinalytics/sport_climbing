@@ -1,0 +1,84 @@
+{
+ "clip_id": "c03",
+ "items": [
+  {
+   "name": "start @ 0.25\u00b10.10",
+   "status": "pass"
+  },
+  {
+   "name": "finish_touch @ 7.05\u00b10.12",
+   "status": "pass"
+  },
+  {
+   "name": "left_hand left_hand_grab H5 @ 1.70\u00b10.40",
+   "status": "pass"
+  },
+  {
+   "name": "right_hand right_hand_grab H6 @ 2.05\u00b10.40",
+   "status": "pass"
+  },
+  {
+   "name": "right_hand right_hand_grab H8 @ 2.55\u00b10.40",
+   "status": "pass"
+  },
+  {
+   "name": "right_hand right_hand_grab H13 @ 4.45\u00b10.40",
+   "status": "pass"
+  },
+  {
+   "name": "left_hand left_hand_grab H14 @ 4.90\u00b10.40",
+   "status": "pass"
+  },
+  {
+   "name": "left_hand left_hand_grab H16 @ 5.20\u00b10.40",
+   "status": "pass"
+  },
+  {
+   "name": "right_hand right_hand_grab H19 @ 6.20\u00b10.45",
+   "status": "known_fail"
+  },
+  {
+   "name": "left_hand left_hand_grab H20 @ 6.50\u00b10.45",
+   "status": "known_fail"
+  },
+  {
+   "name": "left_hand sequence \u2287 H5-H14-H16",
+   "status": "pass"
+  },
+  {
+   "name": "right_hand sequence \u2287 H6-H8-H13",
+   "status": "pass"
+  },
+  {
+   "name": "total 6.73 vs official 6.84 (window -0.35/+0.1)",
+   "status": "pass"
+  },
+  {
+   "name": "result == finish",
+   "status": "pass"
+  },
+  {
+   "name": "moves in [20,45]",
+   "status": "pass"
+  },
+  {
+   "name": "splits monotonic",
+   "status": "pass"
+  },
+  {
+   "name": "no events after finish",
+   "status": "pass"
+  }
+ ],
+ "metrics": {
+  "total_time_s": 6.73,
+  "moves": 30,
+  "slips": 2,
+  "dynamic_moves": 5,
+  "splits": {
+   "5m": 2.03,
+   "10m": 4.53
+  },
+  "n_missed_hold_events": 9
+ }
+}

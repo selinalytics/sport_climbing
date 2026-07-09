@@ -1,0 +1,52 @@
+{
+ "clip_id": "c01",
+ "items": [
+  {
+   "name": "start @ 0.53\u00b10.20",
+   "status": "pass"
+  },
+  {
+   "name": "finish_touch @ 5.78\u00b10.15",
+   "status": "pass"
+  },
+  {
+   "name": "left_hand sequence \u2287 H1-H3-H7-H10-H12-H14-H16-H20",
+   "status": "pass"
+  },
+  {
+   "name": "right_hand sequence \u2287 H2-H3-H6-H8-H11-H13-H18-H19",
+   "status": "pass"
+  },
+  {
+   "name": "total 5.28 vs official 5.45 (window -0.35/+0.05)",
+   "status": "pass"
+  },
+  {
+   "name": "result == finish",
+   "status": "pass"
+  },
+  {
+   "name": "moves in [18,40]",
+   "status": "pass"
+  },
+  {
+   "name": "splits monotonic",
+   "status": "pass"
+  },
+  {
+   "name": "no events after finish",
+   "status": "pass"
+  }
+ ],
+ "metrics": {
+  "total_time_s": 5.28,
+  "moves": 31,
+  "slips": 0,
+  "dynamic_moves": 2,
+  "splits": {
+   "5m": 1.6,
+   "10m": 3.56
+  },
+  "n_missed_hold_events": 1
+ }
+}

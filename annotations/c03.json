@@ -1,0 +1,132 @@
+{
+ "clip_id": "c03",
+ "video": "solo_climb_3.mp4",
+ "args": {
+  "t0": 0.0,
+  "t1": null,
+  "preset": "real"
+ },
+ "provenance": "A. Miroslaw, Tokyo 2020 final, official 6.84 s. All times CLIP time. Facts from 4 rounds of frame-by-frame user review + broadcast clock reconciliation (beep at clip 0.23, pad touch ~7.02-7.07).",
+ "expect": [
+  {
+   "kind": "event",
+   "event": "start",
+   "t": 0.25,
+   "tol": 0.1,
+   "notes": "beep at 0.23 via broadcast timer; motion onset within 0.04"
+  },
+  {
+   "kind": "event",
+   "event": "finish_touch",
+   "t": 7.05,
+   "tol": 0.12,
+   "notes": "user-observed pad touch ~7.02; official-clock-implied 7.07"
+  },
+  {
+   "kind": "event",
+   "event": "left_hand_grab",
+   "hold": "H5",
+   "limb": "left_hand",
+   "t": 1.7,
+   "tol": 0.4
+  },
+  {
+   "kind": "event",
+   "event": "right_hand_grab",
+   "hold": "H6",
+   "limb": "right_hand",
+   "t": 2.05,
+   "tol": 0.4,
+   "notes": "user review r4: RH visibly on H6 at race 1.97 (was mis-credited to H5 pre-hand-point)"
+  },
+  {
+   "kind": "event",
+   "event": "right_hand_grab",
+   "hold": "H8",
+   "limb": "right_hand",
+   "t": 2.55,
+   "tol": 0.4,
+   "notes": "user review r1; dwell diagnostics t 2.36-2.72"
+  },
+  {
+   "kind": "event",
+   "event": "right_hand_grab",
+   "hold": "H13",
+   "limb": "right_hand",
+   "t": 4.45,
+   "tol": 0.4,
+   "notes": "user review r5 image 1: RH on H13 at race 4.23"
+  },
+  {
+   "kind": "event",
+   "event": "left_hand_grab",
+   "hold": "H14",
+   "limb": "left_hand",
+   "t": 4.9,
+   "tol": 0.4,
+   "notes": "user reviews r1+r5"
+  },
+  {
+   "kind": "event",
+   "event": "left_hand_grab",
+   "hold": "H16",
+   "limb": "left_hand",
+   "t": 5.2,
+   "tol": 0.4,
+   "notes": "user review r5"
+  },
+  {
+   "kind": "event",
+   "event": "right_hand_grab",
+   "hold": "H19",
+   "limb": "right_hand",
+   "t": 6.2,
+   "tol": 0.45,
+   "expected_fail": true,
+   "notes": "KNOWN MISS on shipped config. Root cause CORRECTED (round 8): detection coverage, not pose quality \u2014 under a richer color tier this passed (t=6.13) but the global tier switch cost finish/H6. Fix: spatially selective detection enrichment (top-of-wall)."
+  },
+  {
+   "kind": "event",
+   "event": "left_hand_grab",
+   "hold": "H20",
+   "limb": "left_hand",
+   "t": 6.5,
+   "tol": 0.45,
+   "expected_fail": true,
+   "notes": "KNOWN MISS on shipped config. Same root cause as H19; passed at t=6.27 under richer detection. Awaiting spatial enrichment."
+  },
+  {
+   "kind": "sequence",
+   "limb": "left_hand",
+   "holds": [
+    "H5",
+    "H14",
+    "H16"
+   ]
+  },
+  {
+   "kind": "sequence",
+   "limb": "right_hand",
+   "holds": [
+    "H6",
+    "H8",
+    "H13"
+   ]
+  },
+  {
+   "kind": "sanity",
+   "official_time_s": 6.84,
+   "total_window": [
+    -0.35,
+    0.1
+   ],
+   "result": "finish",
+   "moves_range": [
+    20,
+    45
+   ],
+   "splits_monotonic": true,
+   "no_events_after_finish": true
+  }
+ ]
+}

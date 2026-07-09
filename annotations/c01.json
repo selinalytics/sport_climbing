@@ -1,0 +1,19 @@
+{
+  "clip_id": "c01",
+  "video": "solo_climb.mp4",
+  "args": {"t0": 0.0, "t1": 6.8, "preset": "real"},
+  "provenance": "B. Mawem, Tokyo 2020, official 5.45 s (then-Olympic record). Clip has NO running timer; start/finish times are vision-era values spot-checked against the overlay, PENDING full user pixel review. Hand sequences derived v0.2 and visually spot-checked.",
+  "expect": [
+    {"kind": "event", "event": "start", "t": 0.53, "tol": 0.20},
+    {"kind": "event", "event": "finish_touch", "t": 5.78, "tol": 0.15},
+    {"kind": "sequence", "limb": "left_hand",
+     "holds": ["H1", "H3", "H7", "H10", "H12", "H14", "H16", "H20"],
+     "notes": "record beta incl. skips; pending user verification"},
+    {"kind": "sequence", "limb": "right_hand",
+     "holds": ["H2", "H3", "H6", "H8", "H11", "H13", "H18", "H19"],
+     "notes": "pending user verification"},
+    {"kind": "sanity", "official_time_s": 5.45, "total_window": [-0.35, 0.05],
+     "result": "finish", "moves_range": [18, 40],
+     "splits_monotonic": true, "no_events_after_finish": true}
+  ]
+}

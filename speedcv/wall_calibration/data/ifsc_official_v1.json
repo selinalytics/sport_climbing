@@ -1,0 +1,342 @@
+{
+ "schema_version": 1,
+ "wall_model_version": "ifsc-speed-licence-2022-v1",
+ "lane_width_m": 3.0,
+ "wall_height_m": 15.0,
+ "holds": [
+  {
+   "hold_id": "START",
+   "x": 2.0,
+   "y": 0.1,
+   "kind": "start_pad",
+   "radius_m": 0.4,
+   "panel": null,
+   "grid": null,
+   "orientation": null
+  },
+  {
+   "hold_id": "H1",
+   "kind": "hand",
+   "radius_m": 0.12,
+   "x": 2.25,
+   "y": 1.8875,
+   "panel": "DX2",
+   "grid": "F1",
+   "orientation": "D3"
+  },
+  {
+   "hold_id": "H2",
+   "kind": "hand",
+   "radius_m": 0.12,
+   "x": 2.375,
+   "y": 2.1375,
+   "panel": "DX2",
+   "grid": "G3",
+   "orientation": "E5"
+  },
+  {
+   "hold_id": "H3",
+   "kind": "hand",
+   "radius_m": 0.12,
+   "x": 1.625,
+   "y": 2.8875,
+   "panel": "DX2",
+   "grid": "A9",
+   "orientation": "C10"
+  },
+  {
+   "hold_id": "H4",
+   "kind": "hand",
+   "radius_m": 0.12,
+   "x": 0.875,
+   "y": 3.7625,
+   "panel": "SN3",
+   "grid": "G4",
+   "orientation": "G1"
+  },
+  {
+   "hold_id": "H5",
+   "kind": "hand",
+   "radius_m": 0.12,
+   "x": 1.375,
+   "y": 4.5125,
+   "panel": "SN3",
+   "grid": "M10",
+   "orientation": "I8"
+  },
+  {
+   "hold_id": "H6",
+   "kind": "hand",
+   "radius_m": 0.12,
+   "x": 1.75,
+   "y": 5.0125,
+   "panel": "DX4",
+   "grid": "B2",
+   "orientation": "D3"
+  },
+  {
+   "hold_id": "H7",
+   "kind": "hand",
+   "radius_m": 0.12,
+   "x": 1.375,
+   "y": 5.7625,
+   "panel": "SN4",
+   "grid": "M8",
+   "orientation": "L10"
+  },
+  {
+   "hold_id": "H8",
+   "kind": "hand",
+   "radius_m": 0.12,
+   "x": 1.875,
+   "y": 6.6375,
+   "panel": "DX5",
+   "grid": "C3",
+   "orientation": "C6"
+  },
+  {
+   "hold_id": "H9",
+   "kind": "hand",
+   "radius_m": 0.12,
+   "x": 2.125,
+   "y": 7.3875,
+   "panel": "DX5",
+   "grid": "E9",
+   "orientation": "H9"
+  },
+  {
+   "hold_id": "H10",
+   "kind": "hand",
+   "radius_m": 0.12,
+   "x": 1.0,
+   "y": 8.0125,
+   "panel": "SN6",
+   "grid": "H2",
+   "orientation": "E2"
+  },
+  {
+   "hold_id": "H11",
+   "kind": "hand",
+   "radius_m": 0.12,
+   "x": 1.25,
+   "y": 8.6375,
+   "panel": "SN6",
+   "grid": "L7",
+   "orientation": "M9"
+  },
+  {
+   "hold_id": "H12",
+   "kind": "hand",
+   "radius_m": 0.12,
+   "x": 0.75,
+   "y": 8.8875,
+   "panel": "SN6",
+   "grid": "F9",
+   "orientation": "F6"
+  },
+  {
+   "hold_id": "H13",
+   "kind": "hand",
+   "radius_m": 0.12,
+   "x": 1.375,
+   "y": 9.7625,
+   "panel": "SN7",
+   "grid": "M4",
+   "orientation": "A5(dx7)"
+  },
+  {
+   "hold_id": "H14",
+   "kind": "hand",
+   "radius_m": 0.12,
+   "x": 0.875,
+   "y": 10.3875,
+   "panel": "SN7",
+   "grid": "G9",
+   "orientation": "E8"
+  },
+  {
+   "hold_id": "H15",
+   "kind": "hand",
+   "radius_m": 0.12,
+   "x": 1.25,
+   "y": 10.8875,
+   "panel": "SN8",
+   "grid": "L1",
+   "orientation": "H10(sn7)"
+  },
+  {
+   "hold_id": "H16",
+   "kind": "hand",
+   "radius_m": 0.12,
+   "x": 1.125,
+   "y": 11.1375,
+   "panel": "SN8",
+   "grid": "I3",
+   "orientation": "L5"
+  },
+  {
+   "hold_id": "H17",
+   "kind": "hand",
+   "radius_m": 0.12,
+   "x": 0.375,
+   "y": 11.7625,
+   "panel": "SN8",
+   "grid": "C8",
+   "orientation": "E9"
+  },
+  {
+   "hold_id": "H18",
+   "kind": "hand",
+   "radius_m": 0.12,
+   "x": 1.625,
+   "y": 12.5125,
+   "panel": "DX9",
+   "grid": "A2",
+   "orientation": "C4"
+  },
+  {
+   "hold_id": "H19",
+   "kind": "hand",
+   "radius_m": 0.12,
+   "x": 2.125,
+   "y": 13.1375,
+   "panel": "DX9",
+   "grid": "E7",
+   "orientation": "E9"
+  },
+  {
+   "hold_id": "H20",
+   "kind": "hand",
+   "radius_m": 0.12,
+   "x": 1.375,
+   "y": 13.5125,
+   "panel": "SN9",
+   "grid": "M10",
+   "orientation": "A1(dx10)"
+  },
+  {
+   "hold_id": "F1",
+   "kind": "foot",
+   "radius_m": 0.1,
+   "x": 2.25,
+   "y": 0.7625,
+   "panel": "DX1",
+   "grid": "F4",
+   "orientation": "G4"
+  },
+  {
+   "hold_id": "F2",
+   "kind": "foot",
+   "radius_m": 0.1,
+   "x": 1.625,
+   "y": 1.5125,
+   "panel": "DX1",
+   "grid": "A10",
+   "orientation": "B10"
+  },
+  {
+   "hold_id": "F3",
+   "kind": "foot",
+   "radius_m": 0.1,
+   "x": 0.875,
+   "y": 2.1375,
+   "panel": "SN2",
+   "grid": "G3",
+   "orientation": "H3"
+  },
+  {
+   "hold_id": "F4",
+   "kind": "foot",
+   "radius_m": 0.1,
+   "x": 1.875,
+   "y": 4.0125,
+   "panel": "DX3",
+   "grid": "C6",
+   "orientation": "C5"
+  },
+  {
+   "hold_id": "F5",
+   "kind": "foot",
+   "radius_m": 0.1,
+   "x": 1.0,
+   "y": 6.3875,
+   "panel": "SN5",
+   "grid": "H1",
+   "orientation": "H10(sn4)"
+  },
+  {
+   "hold_id": "F6",
+   "kind": "foot",
+   "radius_m": 0.1,
+   "x": 2.125,
+   "y": 6.3875,
+   "panel": "DX5",
+   "grid": "E1",
+   "orientation": "E2"
+  },
+  {
+   "hold_id": "F7",
+   "kind": "foot",
+   "radius_m": 0.1,
+   "x": 1.375,
+   "y": 7.0125,
+   "panel": "SN5",
+   "grid": "M6",
+   "orientation": "M5"
+  },
+  {
+   "hold_id": "F8",
+   "kind": "foot",
+   "radius_m": 0.1,
+   "x": 0.625,
+   "y": 7.1375,
+   "panel": "SN5",
+   "grid": "E7",
+   "orientation": "E6"
+  },
+  {
+   "hold_id": "F9",
+   "kind": "foot",
+   "radius_m": 0.1,
+   "x": 1.75,
+   "y": 10.5125,
+   "panel": "DX7",
+   "grid": "B10",
+   "orientation": "A10"
+  },
+  {
+   "hold_id": "F10",
+   "kind": "foot",
+   "radius_m": 0.1,
+   "x": 2.125,
+   "y": 10.8875,
+   "panel": "DX8",
+   "grid": "E1",
+   "orientation": "F1"
+  },
+  {
+   "hold_id": "F11",
+   "kind": "foot",
+   "radius_m": 0.1,
+   "x": 1.625,
+   "y": 11.3875,
+   "panel": "DX8",
+   "grid": "A5",
+   "orientation": "A6"
+  },
+  {
+   "hold_id": "FINISH",
+   "x": 2.25,
+   "y": 14.95,
+   "kind": "finish_pad",
+   "radius_m": 0.3,
+   "panel": "DX10",
+   "grid": "stop device",
+   "orientation": null
+  }
+ ],
+ "verified": true,
+ "source": "IFSC Speed Licence Rules 01/02/2022, Appendix I route plan",
+ "notes": "Letters assumed left->right as drawn (SN=left column, DX=right); race lanes are mirror images: mirrored lane is x -> 3.0 - x. Wall overhangs 5 deg; coordinates are in the wall plane.",
+ "integrity": "408e4ff1d64942020c6c270e54eca605b3bcd7aade796e0e2bd060c1fec20b00"
+}
