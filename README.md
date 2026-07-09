@@ -1,5 +1,7 @@
 # speedcv — Speed Climbing Video Intelligence
 
+<img src="assets/solo_run.gif" alt="Demo" width="500">
+
 Turns IFSC speed-climbing video into a structured, time-aligned event log:
 who grabbed which hold when, split times, dynamic moves, and finish timing —
 derived from broadcast footage against the standardized IFSC speed wall.
